@@ -1,0 +1,62 @@
+// Guide API
+###
+GET {{url}}/guides
+###
+GET {{url}}/guides/2
+###
+POST {{url}}/guides
+Content-Type: application/json
+
+{
+  "guideName": "John Doe",
+  "guidePhoneNumber": "+45 12345678",
+  "guideEmail": "john.doe@example.com"
+}
+###
+PUT {{url}}/guides/1
+Content-Type: application/json
+
+{
+  "guideName": "Anna Smith",
+  "guidePhoneNumber": "+45 87654321",
+  "guideEmail": "anna.smith@example.com"
+}
+###
+DELETE {{url}}/guides/1
+###
+
+
+// Trip API
+###
+GET {{url}}/trips
+###
+GET {{url}}/trips/1
+###
+POST {{url}}/trips
+Content-Type: application/json
+
+{
+  "tripName": "Mountain Adventure",
+  "startTime": "2025-11-10T08:00:00",
+  "endTime": "2025-11-10T18:00:00",
+  "locationCoordinates": "55.6761,12.5683",
+  "price": 799.95,
+  "category": "HIKING",
+  "guideId": 1
+}
+###
+PUT {{url}}/trips/1
+Content-Type: application/json
+
+{
+  "tripName": "City Walking Tour",
+  "startTime": "2025-12-05T10:00:00",
+  "endTime": "2025-12-05T15:00:00",
+  "locationCoordinates": "55.6802,12.5839",
+  "price": 499.95,
+  "category": "CITY",
+  "guideId": 2
+}
+###
+DELETE {{url}}/trips/1
+###
